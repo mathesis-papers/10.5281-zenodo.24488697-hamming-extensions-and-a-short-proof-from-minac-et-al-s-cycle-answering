@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "nguyen-tan-unitary-cayley-prime-zero-eigenvalue",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/nguyen-tan-unitary-cayley-prime-zero-eigenvalue",
-  "site_url": "https://papers.trureturing.org/nguyen-tan-unitary-cayley-prime-zero-eigenvalue/",
   "doi": "10.5281/zenodo.24488698",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/nguyen-tan-unitary-cayley-prime-zero-eigenvalue",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/nguyen-tan-unitary-cayley-prime-zero-eigenvalue/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "nguyen-tan-unitary-cayley-prime-zero-eigenvalue"
 }
